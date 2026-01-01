@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>student</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body style="position: relative;">
+    <nav class="container" style="position: absolute; height: 655px; width: 270px; background-color: #f2eae1; ">
+        <h4 class=" text-center m-auto mt-3 fw-bold" style="border-left: 5px solid #feb306; width: 15rem;">CRUD
+            OPERATIONS</h4>
+        <div style="margin: 1rem auto; text-align: center;">
+            <img src="./assets/pexels-photo-2379004 1.png" class="w-50 my-2 " style="border-radius: 50%;" alt="">
+
+            <h5 class="fw-bold">Karthi Madesh</h5>
+            <p class="" style="color: #feb306;">Admin</p>
+        </div>
+
+
+        <ul class="nav flex-column gap-2 mt-5    text-center">
+
+            <li class="nav-item">
+                <a class="nav-link text-dark" href="./dashboard.html"><i
+                        class="fa-solid fa-house me-3 fs-5 "></i></i>Home</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-dark" href="#"><i class="fa-solid fa-bookmark me-3 fs-5"></i>Course</a>
+            </li>
+            <li class="nav-item activeNav">
+                <a class="nav-link text-dark" href="./student.html"><i
+                        class="fa-solid fa-graduation-cap me-3 fs-5"></i>Students</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-dark" href="payment.html"><i class="fa-solid fa-dollar-sign  me-3 fs-5"></i>Payment</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-dark" href="#"><i class="fa-solid fa-file me-3 fs-5"></i>Report</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-dark" href="#"><i class="fa-solid fa-sliders me-3 fs-5"></i>Settings</a>
+            </li>
+            <li class="nav-item mt-3">
+                <a class="nav-link text-dark" href="#"></i>Logout <i
+                        class="fa-solid fa-arrow-right-from-bracket"></i></a>
+            </li>
+        </ul>
+    </nav>
+
+    <section>
+        <div class="nav1" style="position: absolute; left: 16.9rem; width: 68.5rem;">
+            <nav class="navbar bg-body-white">
+                <div class="container-fluid">
+                    <a class="text-dark"><i class="fa-regular fa-circle-play fs-5" src="#"></i></a>
+                    <form class="d-flex" role="search">
+                        <div>
+                            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                        </div>
+
+                        <i class="fa-regular fa-bell text-center me-3 ms-2 fs-5" style="align-self: center;"></i>
+                    </form>
+                </div>
+            </nav>
+        </div>
+    </section>
+
+    <section class="bg-body-tertiary"
+        style="position: absolute; left: 16.9rem; top: 3.6rem; width: 68.5rem; height: 37.3rem;overflow: scroll;">
+        <section class="row">
+            <div class="col">
+                <h4 class="ms-4 mt-3">Students List</h4>
+            </div>
+            <div class="col text-end me-3">
+                <i class="fa-solid fa-arrows-up-down me-3"></i>
+                <button type="button" class="btn btn-warning mt-3">ADD NEW STUDENT</button>
+            </div>
+
+        </section >
+        <hr>
+        <section class=" sectionTable container px-4">
+            <table class="table table-hover">
+                <thead>
+                    <tr class="">
+                        <th scope="col" style="background-color:#f8f9fa;color: rgba(150, 146, 146, 0.438);"></th>
+                        <th scope="col" style="background-color:#f8f9fa;color: rgba(150, 146, 146, 0.438);">Name</th>
+                        <th scope="col" style="background-color:#f8f9fa;color: rgba(150, 146, 146, 0.438);">Email</th>
+                        <th scope="col" style="background-color:#f8f9fa;color: rgba(150, 146, 146, 0.438);">Phone</th>
+                        <th scope="col" style="background-color:#f8f9fa;color: rgba(150, 146, 146, 0.438);">Enroll Number</th>
+                        <th scope="col" style="background-color:#f8f9fa;color: rgba(150, 146, 146, 0.438);">Date of admission</th>
+                       
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th><img src="./assets/pexels-photo-2379004 1.png" style="width: 3rem;" alt=""></th>
+                        <td>Karthi</td>
+                        <td>karthi@gmmail.com</td>
+                        <td>7305477760</td>
+                        <td>1234567305477760</td>
+                        <td>08-Dec, 2021 <i class="fa-solid fa-pen ms-5" style="color: #feaf00;"></i> <i class="fa-regular fa-trash-can ms-1" style="color: #feaf00;"></i></td>
+                        
+                    </tr>
+                     <tr>
+                        <th><img src="./assets/pexels-photo-2379004 1.png" style="width: 3rem;" alt=""></th>
+                        <td>Karthi</td>
+                        <td>karthi@gmmail.com</td>
+                        <td>7305477760</td>
+                        <td>1234567305477760</td>
+                        <td>08-Dec, 2021 <i class="fa-solid fa-pen ms-5" style="color: #feaf00;"></i> <i class="fa-regular fa-trash-can ms-1" style="color: #feaf00;"></i></td>
+                        
+                    </tr>
+
+                     <tr>
+                        <th><img src="./assets/pexels-photo-2379004 1.png" style="width: 3rem;" alt=""></th>
+                        <td>Karthi</td>
+                        <td>karthi@gmmail.com</td>
+                        <td>7305477760</td>
+                        <td>1234567305477760</td>
+                        <td>08-Dec, 2021 <i class="fa-solid fa-pen ms-5" style="color: #feaf00;"></i> <i class="fa-regular fa-trash-can ms-1" style="color: #feaf00;"></i></td>
+                        
+                    </tr>
+
+                     <tr>
+                        <th><img src="./assets/pexels-photo-2379004 1.png" style="width: 3rem;" alt=""></th>
+                        <td>Karthi</td>
+                        <td>karthi@gmmail.com</td>
+                        <td>7305477760</td>
+                        <td>1234567305477760</td>
+                        <td>08-Dec, 2021 <i class="fa-solid fa-pen ms-5" style="color: #feaf00;"></i> <i class="fa-regular fa-trash-can ms-1" style="color: #feaf00;"></i></td>
+                        
+                    </tr>
+
+                     <tr>
+                        <th><img src="./assets/pexels-photo-2379004 1.png" style="width: 3rem;" alt=""></th>
+                        <td>Karthi</td>
+                        <td>karthi@gmmail.com</td>
+                        <td>7305477760</td>
+                        <td>1234567305477760</td>
+                        <td>08-Dec, 2021 <i class="fa-solid fa-pen ms-5" style="color: #feaf00;"></i> <i class="fa-regular fa-trash-can ms-1" style="color: #feaf00;"></i></td>
+                        
+                    </tr>
+
+                      <tr>
+                        <th><img src="./assets/pexels-photo-2379004 1.png" style="width: 3rem;" alt=""></th>
+                        <td>Karthi</td>
+                        <td>karthi@gmmail.com</td>
+                        <td>7305477760</td>
+                        <td>1234567305477760</td>
+                        <td>08-Dec, 2021 <i class="fa-solid fa-pen ms-5" style="color: #feaf00;"></i> <i class="fa-regular fa-trash-can ms-1" style="color: #feaf00;"></i></td>
+                        
+                    </tr>
+                      <tr>
+                        <th><img src="./assets/pexels-photo-2379004 1.png" style="width: 3rem;" alt=""></th>
+                        <td>Karthi</td>
+                        <td>karthi@gmmail.com</td>
+                        <td>7305477760</td>
+                        <td>1234567305477760</td>
+                        <td>08-Dec, 2021 <i class="fa-solid fa-pen ms-5" style="color: #feaf00;"></i> <i class="fa-regular fa-trash-can ms-1" style="color: #feaf00;"></i></td>
+                        
+                    </tr>
+                      <tr>
+                        <th><img src="./assets/pexels-photo-2379004 1.png" style="width: 3rem;" alt=""></th>
+                        <td>Karthi</td>
+                        <td>karthi@gmmail.com</td>
+                        <td>7305477760</td>
+                        <td>1234567305477760</td>
+                        <td>08-Dec, 2021 <i class="fa-solid fa-pen ms-5" style="color: #feaf00;"></i> <i class="fa-regular fa-trash-can ms-1" style="color: #feaf00;"></i></td>
+                        
+                    </tr>
+
+                      <tr>
+                        <th><img src="./assets/pexels-photo-2379004 1.png" style="width: 3rem;" alt=""></th>
+                        <td>Karthi</td>
+                        <td>karthi@gmmail.com</td>
+                        <td>7305477760</td>
+                        <td>1234567305477760</td>
+                        <td>08-Dec, 2021 <i class="fa-solid fa-pen ms-5" style="color: #feaf00;"></i> <i class="fa-regular fa-trash-can ms-1" style="color: #feaf00;"></i></td>
+                        
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
