@@ -1,13 +1,42 @@
-nav li{
+nav li {
     width: 12rem;
     align-self: center;
 }
 
-nav li:hover{
-    background-color:#feaf00;
+nav li:hover {
+    background-color: #feaf00;
 }
 
-.activeNav{
-    background-color:#feaf00;
+.activeNav {
+    background-color: #feaf00;
 
+}
+
+.dashSecti1 {
+    position: absolute;
+    left: 16.9rem;
+    top: 3.6rem;
+    width: 68.5rem;
+    height: 37.3rem;
+    display: flex;
+    gap: 1rem;
+
+}
+
+.dashSecti1 div {
+    width: 255px;
+    height: 157px;
+    border-radius: 0.5rem;
+    position: relative;
+}
+.dashSecti1 div h3{
+    position: absolute;
+    right: 1rem;
+    bottom: 0.5rem;
+    font-weight: 800;
+
+}
+
+.dashSecti1 div i{
+    font-size: 2.5rem;
 }
