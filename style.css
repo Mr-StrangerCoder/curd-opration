@@ -1,0 +1,8 @@
+nav li{
+    width: 12rem;
+    align-self: center;
+}
+
+nav li:hover{
+    background-color:#feaf00;
+}
